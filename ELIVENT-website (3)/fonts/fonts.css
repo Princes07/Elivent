@@ -1,0 +1,9 @@
+/* Fonts are bundled so the site looks the same online and offline (both are SIL Open Font License). */
+@font-face{font-family:'Crimson Text';src:url('CrimsonText-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('CrimsonText-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('CrimsonText-SemiBold.ttf') format('truetype');font-weight:500 600;font-style:normal;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('CrimsonText-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('Inter-Regular.otf') format('opentype');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url('Inter-Medium.otf') format('opentype');font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url('Inter-SemiBold.otf') format('opentype');font-weight:600;font-display:swap}
+@font-face{font-family:'Inter';src:url('Inter-Bold.otf') format('opentype');font-weight:700 800;font-display:swap}
